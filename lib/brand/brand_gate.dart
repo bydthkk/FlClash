@@ -116,7 +116,7 @@ class _BrandGateState extends ConsumerState<BrandGate> {
   }
 
   Future<void> _waitForAppController() async {
-    for (var i = 0; i < 60; i++) {
+    for (var i = 0; i < 300; i++) {
       if (appController.isAttach) return;
       await Future<void>.delayed(const Duration(milliseconds: 100));
     }
